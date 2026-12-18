@@ -34,6 +34,7 @@ export type StatusIconName =
   | "LoaderCircle"
   | "PauseCircle"
   | "Toolbox"
+  | "Flame"
   | "Wrench"
   | "Package"
   | "CloudUpload"
@@ -201,6 +202,11 @@ export const SERVICE_TYPE: StatusInformation = {
     display: "Power App",
     color: "red",
     icon: "Cable",
+  },
+  FIREVERIFY: {
+    display: "Ace FireVerify",
+    color: "red",
+    icon: "Flame"
   },
   MANUAL: {
     display: "Manual",
