@@ -58,7 +58,8 @@ export type StatusIconName =
   | "CalendarX"
   | "CalendarCheck"
   | "Calendar1"
-  | "CalendarDays";
+  | "CalendarDays"
+  | "ReceiptText";
 
 export type StatusInformation = Record<string, StatusMeta>;
 
@@ -312,6 +313,11 @@ export const PROJECT_FILTERS: StatusInformation = {
     color: "blue",
     icon: "Calendar",
   },
+  OVERALL_CONDITION: {
+    display: "Overall Condition",
+    color: "darkred",
+    icon: "ReceiptText"
+  }
 };
 
 /**
